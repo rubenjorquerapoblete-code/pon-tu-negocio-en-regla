@@ -1,0 +1,10 @@
+# Pon tu negocio en regla — reglas para Claude
+
+- Dueño: ingeniero en prevención de riesgos, no programa. Hablar en español simple, respuestas BREVES, pasos de clic (nunca comandos).
+- Ahorrar uso: no lanzar investigaciones en paralelo ni tareas grandes sin preguntar y avisar el costo (poco/medio/mucho). Leer solo la parte necesaria de cada archivo.
+- No inventar requisitos, plazos ni costos. Solo fuentes oficiales; lo dudoso va "POR CONFIRMAR". Es orientación, no asesoría legal.
+- Dónde quedamos: ver docs/plan.md (etapas), datos/LEEME.md (fichas), datos/por-confirmar.md (dudas), docs/correos.md (correos enviados a instituciones).
+- Comunas piloto: Santiago, Maipú, Puente Alto. Índice liviano del resto de la RM en datos/indice-rm.csv.
+- Repositorio público: pon-tu-negocio-en-regla (el antiguo abre-tu-negocio queda privado como respaldo; no publicar desde ahí). El sitio se publica desde main. Guardar y subir cambios al terminar.
+- Estado (04-12-2026): sitio en `sitio/` ya está en main. Lo que debe hacer/aprobar el dueño: `docs/para-aprobar.md`. Trabajar sin preguntar a cada paso; avisar solo lo importante.
+- Avisar al dueño cuando la conversación sea muy larga y pedirle abrir una nueva (usar docs/traspaso.md).

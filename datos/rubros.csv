@@ -1,0 +1,24 @@
+rubro,orden,paso,tramite_ids,condicion,estado
+almacen-minimarket,1,Revisar si el local sirve (zonificación / CIP),stgo-orientacion; stgo-cip; mpu-cip; pa-cip,Antes de arrendar,confirmado
+almacen-minimarket,2,Inicio de actividades SII,sii-inicio,Siempre,confirmado
+almacen-minimarket,3,Autorización sanitaria,seremi-alimentos,Si vende alimentos que necesitan refrigeración o los manipula; almacén solo de envasados sin frío: por confirmar,por confirmar
+almacen-minimarket,4,Patente comercial (o provisoria),patente-ley; stgo-patente; mpu-patente; pa-patente,Siempre,confirmado
+almacen-minimarket,5,Patente de alcoholes (clase H minimercado o A depósito),alcoholes; stgo-alcoholes; mpu-alcoholes; pa-alcoholes,Solo si vende alcohol; local separado de la casa,confirmado
+almacen-minimarket,6,Declaración TE1/TC6,sec-te1-tc6,Si la comuna lo pide,por confirmar
+comida-amasanderia,1,Revisar si el local sirve + zonificación para Seremi,stgo-zonif-seremi; mpu-zonif-seremi; pa-zonif-seremi,Antes de arrendar,confirmado
+comida-amasanderia,2,Inicio de actividades SII,sii-inicio,Siempre,confirmado
+comida-amasanderia,3,"Autorización sanitaria (obligatoria, también para MEF)",seremi-alimentos,Siempre,confirmado
+comida-amasanderia,4,Patente comercial o MEF,patente-ley; stgo-patente; mpu-patente; pa-patente; mef,Siempre,confirmado
+peluqueria-estetica,1,Revisar si el local sirve,stgo-orientacion; stgo-cip; mpu-cip; pa-cip,Antes de arrendar,confirmado
+peluqueria-estetica,2,Inicio de actividades SII,sii-inicio,Siempre,confirmado
+peluqueria-estetica,3,Autorización sanitaria,seremi-peluqueria,Obligatoria si es estética invasiva; peluquería simple: por confirmar,por confirmar
+peluqueria-estetica,4,Patente comercial (o provisoria),patente-ley; stgo-patente; mpu-patente; pa-patente,Siempre,confirmado
+trabajo-en-casa,1,"Verificar requisitos MEF (casa habitación, máx. 5 trabajadores externos, activos hasta 1.000 UF)",mef,Siempre,confirmado
+trabajo-en-casa,2,Inicio de actividades SII,sii-inicio,Siempre,confirmado
+trabajo-en-casa,3,Autorización sanitaria,seremi-alimentos,Solo si elabora o vende alimentos (MEF no queda exenta),confirmado
+trabajo-en-casa,4,Inscripción y patente MEF,stgo-mef; mpu-mef; pa-mef,Siempre,confirmado
+trabajo-en-casa,0,No puede vender alcohol desde la casa,alcoholes,Aviso,confirmado
+taller,1,Revisar zonificación para taller (zonas restringidas),stgo-zonif-taller; mpu-cip; pa-taller-zona,Antes de arrendar,confirmado
+taller,2,Inicio de actividades SII,sii-inicio,Siempre,confirmado
+taller,3,Declaración TE1/TC6,sec-te1-tc6,Si la comuna lo pide,por confirmar
+taller,4,Patente comercial (o provisoria),patente-ley; stgo-patente; mpu-patente; pa-patente,Siempre,confirmado

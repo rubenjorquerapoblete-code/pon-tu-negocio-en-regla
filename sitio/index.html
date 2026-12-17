@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pon tu negocio en regla</title>
+<style>
+:root{--bg:#fafaf7;--tx:#1d2430;--ac:#0b6b4f;--bd:#d9d9d0;--ok:#e3f3ea;--pc:#fff1d6}
+@media(prefers-color-scheme:dark){:root{--bg:#161a1f;--tx:#e8e8e2;--ac:#4cc79b;--bd:#343a42;--ok:#173326;--pc:#3a2f14}}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.5 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:1.7rem;margin:.3em 0}
+.sub{opacity:.8;margin-top:0}
+label{display:block;font-weight:600;margin:14px 0 4px}
+select,button{font:inherit;padding:10px;width:100%;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)}
+button{background:var(--ac);color:#fff;border:0;font-weight:600;margin-top:16px;cursor:pointer}
+.aviso{font-size:.85rem;border:1px solid var(--bd);border-radius:8px;padding:10px;margin:16px 0}
+.paso{border:1px solid var(--bd);border-radius:10px;padding:12px;margin:12px 0}
+.paso h3{margin:0 0 4px;font-size:1.05rem}
+.etq{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:99px;margin-left:6px}
+.confirmado{background:var(--ok)}.porconf{background:var(--pc)}
+.cond{font-size:.9rem;opacity:.85}
+dl{margin:8px 0 0}dt{font-weight:600;font-size:.85rem;margin-top:6px}dd{margin:0}
+a{color:var(--ac)}
+#imp{display:none;background:transparent;color:var(--ac);border:2px solid var(--ac)}
+.hecho{display:flex;gap:8px;align-items:center;margin-top:8px;font-size:.9rem;font-weight:400}
+.hecho input{width:22px;height:22px}
+#tit{display:none;font-weight:600;margin:12px 0}
+@media(max-width:480px){main{padding:12px}h1{font-size:1.4rem}}
+@media print{select,label[for],button,.hecho,footer,#imp{display:none!important}#tit{display:block}body{background:#fff;color:#000}.paso{break-inside:avoid}}
+footer{font-size:.8rem;opacity:.8;margin:24px 0}
+</style>
+</head>
+<body><main>
+<h1>Pon tu negocio en regla</h1>
+<p class="sub">Qué trámites te tocan, en qué orden y cuánto cuestan. Elige tu rubro y tu comuna.</p>
+<label for="rubro">¿Qué tipo de negocio es?</label>
+<select id="rubro">
+<option value="almacen-minimarket">Almacén / minimarket</option>
+<option value="comida-amasanderia">Comida preparada / amasandería</option>
+<option value="peluqueria-estetica">Peluquería / estética</option>
+<option value="trabajo-en-casa">Trabajo desde la casa</option>
+<option value="taller">Taller (mecánico o de oficio)</option>
+</select>
+<label for="comuna">¿En qué comuna?</label>
+<select id="comuna">
+<option value="santiago">Santiago</option>
+<option value="maipu">Maipú</option>
+<option value="puente-alto">Puente Alto</option>
+</select>
+<button id="ver">Ver mis pasos</button>
+<div id="tit"></div>
+<button id="imp">Imprimir o guardar mi lista (PDF)</button>
+<div id="res"></div>
+<div class="aviso"><b>Aviso:</b> Esta información es orientación general basada en fuentes oficiales. No reemplaza la asesoría de un abogado ni la respuesta de la institución. Confirma siempre en la fuente. <i>(Textos legales pendientes de revisión legal.)</i></div>
+<footer><span id="err">¿Encontraste un error? Correo de contacto por definir.</span><br>Privacidad: este sitio no pide datos personales ni usa cookies. Lo que marques como «hecho» queda solo en tu aparato.</footer>
+</main>
+<script src="datos.js"></script>
+<script>
+const CORREO_CONTACTO=''; // poner aquí el correo cuando exista
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function etq(e){return e==='confirmado'?'<span class="etq confirmado">confirmado</span>':'<span class="etq porconf">por confirmar</span>'}
+function url(u){return /^https?:/.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">Ver fuente oficial</a>`:'Fuente: en revisión (enlace por agregar)'}
+function lin(u){if(!u)return '';return /^https?:/.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">Hacerlo en línea</a> · `:`En línea: ${esc(u)} · `}
+if(CORREO_CONTACTO)$('err').innerHTML=`¿Encontraste un error? <a href="mailto:${CORREO_CONTACTO}">Avísanos</a>`;
+const lee=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const guarda=(k,v)=>{try{v?localStorage.setItem(k,'1'):localStorage.removeItem(k)}catch(e){}};
+$('imp').onclick=()=>window.print();
+$('res').addEventListener('change',e=>{if(e.target.dataset.k)guarda(e.target.dataset.k,e.target.checked)});
+$('ver').onclick=()=>{
+  const rubro=$('rubro').value, com=$('comuna').value;
+  const pasos=PASOS.filter(p=>p.rubro===rubro).sort((a,b)=>(+a.orden||99)-(+b.orden||99)||0);
+  // orden 0 = aviso, va al final
+  pasos.sort((a,b)=>(a.orden==0)-(b.orden==0));
+  let h='';
+  pasos.forEach((p,i)=>{
+    const ids=p.tramite_ids.split(';').map(s=>s.trim()).filter(Boolean)
+      .map(id=>TRAMITES[id]).filter(t=>t&&(t.ambito==='nacional'||t.ambito===com));
+    h+=`<div class="paso"><h3>${p.orden==0?'Ojo':'Paso '+(i+1)}: ${esc(p.paso)} ${etq(p.estado)}</h3><div class="cond">${esc(p.condicion)}</div>`;
+    ids.forEach(t=>{h+=`<dl><dt>${esc(t.tramite)} — ${esc(t.institucion)} ${etq(t.estado)}</dt>
+<dd><b>Documentos:</b> ${esc(t.documentos)}</dd><dd><b>Costo:</b> ${esc(t.costo)}</dd><dd><b>Plazo:</b> ${esc(t.plazo)}</dd>
+<dd>${lin(t.en_linea)}${url(t.fuente)} · revisado ${esc(t.revisado)}</dd></dl>`});
+    if(!ids.length)h+='<p><i>Datos de esta comuna: por confirmar.</i></p>';
+    const k=rubro+'|'+com+'|'+i;
+    h+=`<label class="hecho"><input type="checkbox" data-k="${k}" ${lee(k)?'checked':''}> Ya lo hice</label></div>`;
+  });
+  $('res').innerHTML=h;
+  $('tit').textContent='Mis pasos: '+$('rubro').selectedOptions[0].text+' — '+$('comuna').selectedOptions[0].text+' ('+new Date().toLocaleDateString('es-CL')+')';
+  $('imp').style.display='block';
+};
+</script>
+</body></html>
