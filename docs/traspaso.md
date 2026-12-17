@@ -17,4 +17,4 @@ Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negoci
 
 ## Siguiente para Claude
 - Cuando Pages esté activo: revisar que el sitio cargue.
-- Con las respuestas de los correos: actualizar datos/tramites.csv (POR CONFIRMAR -> confirmado) y regenerar con `python3 sitio/generar_datos.py`.
+- Con las respuestas de los correos: actualizar datos/tramites.csv (POR CONFIRMAR -> confirmado) y regenerar con `python3 sitio/generar_datos.py` y luego `python3 sitio/generar_paginas.py` (crea las 15 páginas para Google y sitemap.xml).

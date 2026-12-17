@@ -16,3 +16,7 @@ Orden: de lo más importante a lo menos. Cuando hagas uno, avísame y lo marco.
 7. Precio de la carpeta pagada y forma de cobro (pago único o suscripción).
 8. Cómo se conecta con Matriz Legal (y si ya tiene usuarios).
 9. Abogado para revisar aviso legal y términos (hoy dice "pendiente de revisión legal").
+
+## Para aparecer en Google (después de publicar el sitio)
+10. **Registrar el sitio en Google Search Console** (gratis): entra a search.google.com/search-console con tu cuenta Google → "Agregar propiedad" → "Prefijo de la URL" → pega https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ → elige el método "Etiqueta HTML" y pégame el código que te dé. Yo lo pongo en el sitio, tú aprietas "Verificar", y luego en "Sitemaps" escribes `sitemap.xml` → Enviar.
+11. **Compartir el enlace** en grupos de emprendedores de Facebook/WhatsApp de cada comuna: los enlaces desde otros sitios ayudan a subir en Google.
