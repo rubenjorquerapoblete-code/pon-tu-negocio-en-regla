@@ -9,7 +9,7 @@ Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negoci
 - Los 23 trámites de comuna tienen enlace oficial (no verificados desde el servidor, que los bloquea).
 
 ## Pendiente (lo hace el dueño)
-1. HECHO 18-12-2026: sitio publicado en https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (inicio, 15 páginas por rubro y comuna, y sitemap.xml cargan bien). Siguiente: Google Search Console (ver docs/para-aprobar.md punto 10).
+1. HECHO 18-12-2026: sitio publicado en https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (inicio, 15 páginas por rubro y comuna, y sitemap.xml cargan bien). Verificado en Google Search Console el 18-12 (archivo sitio/google87a93b68c7548fcf.html; no borrarlo). Imagen para redes y favicon listos. Página de estado: docs/estado.html.
 2. Enviar los 6 correos y traer las respuestas.
 3. Dar correo de contacto (variable CORREO_CONTACTO en sitio/index.html).
 4. Revisar nombre en inapi.cl y nic.cl.

@@ -40,11 +40,11 @@ footer{font-size:14px;opacity:.75}
 </head>
 <body>
 <header class="band"><div class="in">
-<h1>El sitio está en línea; falta que Google lo conozca</h1>
-<p>Pon tu negocio en regla ya se publica solo desde GitHub. El siguiente paso es verificarlo en Google Search Console y enviar el mapa del sitio. Estado al 18-12-2026.</p>
-<div class="bar" role="img" aria-label="7 de 16 tareas hechas"><span style="width:43.75%"></span></div>
+<h1>El sitio está en línea y verificado en Google</h1>
+<p>Pon tu negocio en regla ya se publica solo desde GitHub. Ya está verificado en Google Search Console; falta enviar el mapa del sitio y esperar unas semanas a que Google lo muestre. Estado al 18-12-2026.</p>
+<div class="bar" role="img" aria-label="8 de 17 tareas hechas"><span style="width:47%"></span></div>
 <div class="nums">
-<div><b>7</b><small>hecho</small></div>
+<div><b>8</b><small>hecho</small></div>
 <div><b>9</b><small>pendiente</small></div>
 <div><b>48</b><small>datos "por confirmar"</small></div>
 <div><b>16</b><small>páginas publicadas</small></div>
@@ -70,7 +70,7 @@ footer{font-size:14px;opacity:.75}
 <script>
 {
 const falta=[
- ["Verificar en Google Search Console","Tú, luego Claude",1,"Pegar la etiqueta <code>google-site-verification</code> en <code>sitio/index.html</code>, verificar y enviar <code>sitemap.xml</code>. Sin esto Google puede tardar mucho en encontrar el sitio."],
+ ["Enviar el mapa del sitio a Google","Tú",1,"Search Console → Sitemaps → escribir <code>sitemap.xml</code> → Enviar (si aún no lo hiciste)."],
  ["Ocultar tu correo en GitHub","Tú",1,"Settings → Emails → \"Keep my email addresses private\". Evita que tu Gmail aparezca en cambios futuros hechos desde la web."],
  ["Correo de contacto","Tú",0,"Variable <code>CORREO_CONTACTO</code> vacía en <code>sitio/index.html</code>; el botón \"¿Encontraste un error?\" no funciona."],
  ["Confirmar datos con instituciones","Tú, luego Claude",0,"Enviar los 6 correos de <code>docs/correos.md</code>. Con las respuestas se actualiza <code>datos/tramites.csv</code> y se regeneran las páginas."],
@@ -81,6 +81,7 @@ const falta=[
  ["Modelo de negocio","Decisión",0,"Precio de la carpeta pagada, forma de cobro y conexión con Matriz Legal."]
 ];
 const hecho=[
+ ["Verificado en Google Search Console","Con el archivo <code>google87a93b68c7548fcf.html</code> en el sitio (no borrarlo). 18-12-2026."],
  ["Publicación automática","GitHub Pages con GitHub Actions; se publica sola al cambiar <code>sitio/</code> en main."],
  ["Repositorio público limpio","Un solo guardado inicial, sin tu Gmail. El antiguo queda privado como respaldo."],
  ["16 páginas para Google","Inicio + 15 guías (5 rubros × 3 comunas), cada una con título, descripción, URL canónica y Open Graph."],
