@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estado del sitio</title>
+<meta name="claude:search" content="Página de estado técnico del sitio Pon tu negocio en regla: qué ya está funcionando y qué falta, con quién lo hace y por qué importa. Lista de pendientes ordenada por prioridad, con barra de avance, en verde y blanco. Tablero de pendientes, checklist de lanzamiento.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111814);--ink:light-dark(#14201b,#e6ede9);--ac:light-dark(#0b6b4f,#4cc79b);--band:light-dark(#0b6b4f,#0e3b2d);--soft:light-dark(#e6f2ec,#1a2a23);--warn:light-dark(#b4500a,#f0a35c);--rule:light-dark(#d6e2dc,#2b3a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1000px;margin:0 auto}
+header{background:var(--band);color:#fff}
+header h1{font:700 clamp(32px,5vw,48px)/1.05 "Inter",system-ui,sans-serif;margin:0 0 12px}
+header p{margin:0;max-width:60ch;font-size:17px;opacity:.92}
+header a{color:#fff}
+.bar{display:flex;height:22px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.2);margin:24px 0 8px}
+.bar span{background:#fff}
+.nums{display:flex;flex-wrap:wrap;gap:28px;margin-top:18px}
+.nums b{display:block;font-size:40px;line-height:1}
+.nums small{font-size:14px;opacity:.9}
+h2{font-size:26px;line-height:1.1;margin:0 0 6px}
+.sub{margin:0 0 20px;opacity:.8}
+ol,ul{list-style:none;padding:0;margin:0}
+li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-top:1px solid var(--rule)}
+li h3{margin:0;font-size:17px}
+li p{margin:2px 0 0;grid-column:1/-1;font-size:15px;opacity:.85}
+code{font-size:14px;background:var(--soft);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.who{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--soft);color:var(--ac);align-self:start;white-space:nowrap}
+.urg .who{background:var(--warn);color:#fff}
+.done li{grid-template-columns:auto minmax(0,1fr)}
+.done li::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--ac);margin-top:6px}
+.done li p{grid-column:2}
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+footer{font-size:14px;opacity:.75}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>El sitio está en línea; falta que Google lo conozca</h1>
+<p>Pon tu negocio en regla ya se publica solo desde GitHub. El siguiente paso es verificarlo en Google Search Console y enviar el mapa del sitio. Estado al 18-12-2026.</p>
+<div class="bar" role="img" aria-label="6 de 16 tareas hechas"><span style="width:37.5%"></span></div>
+<div class="nums">
+<div><b>6</b><small>hecho</small></div>
+<div><b>10</b><small>pendiente</small></div>
+<div><b>48</b><small>datos "por confirmar"</small></div>
+<div><b>16</b><small>páginas publicadas</small></div>
+</div>
+<p style="margin-top:18px"><a href="https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/">rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla</a></p>
+</div></header>
+
+<section class="band"><div class="in two">
+<div>
+<h2>Falta</h2>
+<p class="sub">De lo más urgente a lo menos.</p>
+<ol id="falta"></ol>
+</div>
+<div>
+<h2>Ya funciona</h2>
+<p class="sub">Revisado desde el servidor el 18-12-2026.</p>
+<ul class="done" id="hecho"></ul>
+</div>
+</div></section>
+
+<footer class="band"><div class="in">Orientación técnica del proyecto; no es asesoría legal. Fuente: docs/para-aprobar.md y docs/traspaso.md del repositorio pon-tu-negocio-en-regla.</div></footer>
+
+<script>
+{
+const falta=[
+ ["Verificar en Google Search Console","Tú, luego Claude",1,"Pegar la etiqueta <code>google-site-verification</code> en <code>sitio/index.html</code>, verificar y enviar <code>sitemap.xml</code>. Sin esto Google puede tardar mucho en encontrar el sitio."],
+ ["Ocultar tu correo en GitHub","Tú",1,"Settings → Emails → \"Keep my email addresses private\". Evita que tu Gmail aparezca en cambios futuros hechos desde la web."],
+ ["Correo de contacto","Tú",0,"Variable <code>CORREO_CONTACTO</code> vacía en <code>sitio/index.html</code>; el botón \"¿Encontraste un error?\" no funciona."],
+ ["Confirmar datos con instituciones","Tú, luego Claude",0,"Enviar los 6 correos de <code>docs/correos.md</code>. Con las respuestas se actualiza <code>datos/tramites.csv</code> y se regeneran las páginas."],
+ ["Revisar el nombre","Tú",0,"Búsqueda de marca en inapi.cl y de dominio en nic.cl."],
+ ["Dominio propio (.cl)","Decisión",0,"Hoy el sitio vive en una subcarpeta de github.io, donde Google no lee <code>robots.txt</code>. Un dominio propio da más confianza y permite usarlo. Tiene costo anual: confirmarlo en nic.cl."],
+ ["Imagen para redes y favicon","Claude",0,"Sin imagen, el enlace se ve sin foto al compartirlo en WhatsApp o Facebook."],
+ ["Estadísticas de visitas","Decisión",0,"No hay medición. Si se agrega, hay que cambiar el aviso de privacidad, que hoy dice \"sin cookies\"."],
+ ["Revisión legal","Abogado",0,"Aviso legal y términos dicen \"pendiente de revisión legal\"."],
+ ["Modelo de negocio","Decisión",0,"Precio de la carpeta pagada, forma de cobro y conexión con Matriz Legal."]
+];
+const hecho=[
+ ["Publicación automática","GitHub Pages con GitHub Actions; se publica sola al cambiar <code>sitio/</code> en main."],
+ ["Repositorio público limpio","Un solo guardado inicial, sin tu Gmail. El antiguo queda privado como respaldo."],
+ ["16 páginas para Google","Inicio + 15 guías (5 rubros × 3 comunas), cada una con título, descripción, URL canónica y Open Graph."],
+ ["Mapa del sitio","<code>sitemap.xml</code> con las 16 direcciones."],
+ ["Texto legible sin JavaScript","Los pasos están escritos en cada guía, así Google los lee directo."],
+ ["Datos con fuente oficial","Trámites de Santiago, Maipú y Puente Alto con enlace a la fuente."]
+];
+document.getElementById('falta').innerHTML=falta.map(([t,w,u,d])=>`<li class="${u?'urg':''}"><h3>${t}</h3><span class="who">${u?'Urgente · ':''}${w}</span><p>${d}</p></li>`).join('');
+document.getElementById('hecho').innerHTML=hecho.map(([t,d])=>`<li><div><h3>${t}</h3><p style="margin:2px 0 0">${d}</p></div></li>`).join('');
+}
+</script>
+</body>
+</html>
