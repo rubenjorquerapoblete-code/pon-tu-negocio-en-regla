@@ -74,6 +74,15 @@ for rv, rt in RUBROS:
 <meta property="og:type" content="article">
 <meta property="og:url" content="{BASE}{slug}.html">
 <meta property="og:locale" content="es_CL">
+<meta property="og:image" content="https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/imagen-redes.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pon tu negocio en regla: lista de trámites con casillas marcadas">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0b6b4f">
 <style>{css}</style>
 </head>
 <body><main>
