@@ -42,10 +42,10 @@ footer{font-size:14px;opacity:.75}
 <header class="band"><div class="in">
 <h1>El sitio está en línea; falta que Google lo conozca</h1>
 <p>Pon tu negocio en regla ya se publica solo desde GitHub. El siguiente paso es verificarlo en Google Search Console y enviar el mapa del sitio. Estado al 18-12-2026.</p>
-<div class="bar" role="img" aria-label="6 de 16 tareas hechas"><span style="width:37.5%"></span></div>
+<div class="bar" role="img" aria-label="7 de 16 tareas hechas"><span style="width:43.75%"></span></div>
 <div class="nums">
-<div><b>6</b><small>hecho</small></div>
-<div><b>10</b><small>pendiente</small></div>
+<div><b>7</b><small>hecho</small></div>
+<div><b>9</b><small>pendiente</small></div>
 <div><b>48</b><small>datos "por confirmar"</small></div>
 <div><b>16</b><small>páginas publicadas</small></div>
 </div>
@@ -76,7 +76,6 @@ const falta=[
  ["Confirmar datos con instituciones","Tú, luego Claude",0,"Enviar los 6 correos de <code>docs/correos.md</code>. Con las respuestas se actualiza <code>datos/tramites.csv</code> y se regeneran las páginas."],
  ["Revisar el nombre","Tú",0,"Búsqueda de marca en inapi.cl y de dominio en nic.cl."],
  ["Dominio propio (.cl)","Decisión",0,"Hoy el sitio vive en una subcarpeta de github.io, donde Google no lee <code>robots.txt</code>. Un dominio propio da más confianza y permite usarlo. Tiene costo anual: confirmarlo en nic.cl."],
- ["Imagen para redes y favicon","Claude",0,"Sin imagen, el enlace se ve sin foto al compartirlo en WhatsApp o Facebook."],
  ["Estadísticas de visitas","Decisión",0,"No hay medición. Si se agrega, hay que cambiar el aviso de privacidad, que hoy dice \"sin cookies\"."],
  ["Revisión legal","Abogado",0,"Aviso legal y términos dicen \"pendiente de revisión legal\"."],
  ["Modelo de negocio","Decisión",0,"Precio de la carpeta pagada, forma de cobro y conexión con Matriz Legal."]
@@ -87,6 +86,7 @@ const hecho=[
  ["16 páginas para Google","Inicio + 15 guías (5 rubros × 3 comunas), cada una con título, descripción, URL canónica y Open Graph."],
  ["Mapa del sitio","<code>sitemap.xml</code> con las 16 direcciones."],
  ["Texto legible sin JavaScript","Los pasos están escritos en cada guía, así Google los lee directo."],
+ ["Imagen para redes y favicon","<code>imagen-redes.png</code> (1200×630) para WhatsApp y Facebook, e ícono de pestaña en todas las páginas."],
  ["Datos con fuente oficial","Trámites de Santiago, Maipú y Puente Alto con enlace a la fuente."]
 ];
 document.getElementById('falta').innerHTML=falta.map(([t,w,u,d])=>`<li class="${u?'urg':''}"><h3>${t}</h3><span class="who">${u?'Urgente · ':''}${w}</span><p>${d}</p></li>`).join('');
