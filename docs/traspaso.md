@@ -9,7 +9,7 @@ Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negoci
 - Los 23 trámites de comuna tienen enlace oficial (no verificados desde el servidor, que los bloquea).
 
 ## Pendiente (lo hace el dueño)
-1. Activar GitHub Pages en el repositorio nuevo pon-tu-negocio-en-regla: Configuración -> Pages -> Source: GitHub Actions. Se creó limpio el 17-12 para no exponer el Gmail del dueño (el antiguo era privado y tenía ese correo en su historia).
+1. HECHO 18-12-2026: sitio publicado en https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (inicio, 15 páginas por rubro y comuna, y sitemap.xml cargan bien). Siguiente: Google Search Console (ver docs/para-aprobar.md punto 10).
 2. Enviar los 6 correos y traer las respuestas.
 3. Dar correo de contacto (variable CORREO_CONTACTO en sitio/index.html).
 4. Revisar nombre en inapi.cl y nic.cl.

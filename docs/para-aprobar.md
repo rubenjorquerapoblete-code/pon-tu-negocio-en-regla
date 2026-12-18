@@ -3,7 +3,7 @@
 Orden: de lo más importante a lo menos. Cuando hagas uno, avísame y lo marco.
 
 ## Urgente (desbloquea todo)
-1. **Publicar el sitio** (17-12: se creó este repositorio público y limpio para no mostrar tu Gmail). GitHub → pon-tu-negocio-en-regla → Configuración → Pages → en "Build and deployment", Source: *GitHub Actions*. Avísame y yo lanzo la publicación. Dirección: https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ . Antes: en tu cuenta, Settings → Emails, marca "Keep my email addresses private".
+1. ~~Publicar el sitio~~ HECHO 18-12-2026: https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (falta: en tu cuenta, Settings → Emails, marcar "Keep my email addresses private").
 2. **Enviar los 6 correos** de `docs/correos.md` (cambiar [Tu nombre] y [tu teléfono]). Cuando respondan, pégame las respuestas.
 3. **Dar un correo de contacto** para el botón "¿Encontraste un error?".
 
