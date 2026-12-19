@@ -9,3 +9,10 @@
 - Estado (04-12-2026): sitio en `sitio/` ya está en main. Lo que debe hacer/aprobar el dueño: `docs/pendientes.md`. Trabajar sin preguntar a cada paso; avisar solo lo importante.
 - Avisar al dueño cuando la conversación sea muy larga y pedirle abrir una nueva (usar docs/traspaso.md).
 - Índice de todos los proyectos: repositorio `mis-proyectos` (actualizar la fila de este proyecto al terminar).
+
+## Memoria entre sesiones (dueño, 19-12-2026)
+
+- Al iniciar cada sesión se cargan solos `docs/decisiones.md` (lo que el dueño ya respondió), el traspaso y la lista de pendientes del dueño. No volver a preguntar lo que ya está respondido ahí.
+- Cada respuesta o decisión nueva del dueño se anota en `docs/decisiones.md` con fecha, en el mismo momento.
+- Al terminar, un aviso automático pide actualizar el traspaso, los pendientes y la fila del proyecto en `mis-proyectos` si hubo cambios.
+- El dueño solo hace lo que exige pagar, poner una contraseña o iniciar sesión. Todo lo demás lo hace Claude.

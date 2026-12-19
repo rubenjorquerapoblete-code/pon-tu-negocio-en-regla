@@ -20,3 +20,6 @@ Orden: de lo más importante a lo menos. Cuando hagas uno, avísame y lo marco.
 ## Para aparecer en Google (después de publicar el sitio)
 10. ~~Registrar el sitio en Google Search Console~~ VERIFICADO 18-12-2026 con el archivo sitio/google87a93b68c7548fcf.html (no borrarlo). Falta solo: Sitemaps → `sitemap.xml` → Enviar. Pasos originales: **Registrar el sitio en Google Search Console** (gratis): entra a search.google.com/search-console con tu cuenta Google → "Agregar propiedad" → "Prefijo de la URL" → pega https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ → elige el método "Etiqueta HTML" y pégame el código que te dé. Yo lo pongo en el sitio, tú aprietas "Verificar", y luego en "Sitemaps" escribes `sitemap.xml` → Enviar.
 11. **Compartir el enlace** en grupos de emprendedores de Facebook/WhatsApp de cada comuna: los enlaces desde otros sitios ayudan a subir en Google.
+
+## Redes sociales (19-12-2026)
+- **Páginas de Facebook e Instagram de Pon tu negocio en regla:** Claude prepara el nombre, la descripción, la foto de perfil y la portada; usted solo inicia sesión en Facebook y crea la página con esos datos (Meta no permite que una máquina cree cuentas). Después Claude prepara y programa las publicaciones.
