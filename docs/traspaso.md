@@ -1,6 +1,6 @@
 # Traspaso a conversación nueva (17-12-2026)
 
-Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negocio-en-regla (desde 17-12; el antiguo abre-tu-negocio queda privado como respaldo). Leer CLAUDE.md y docs/para-aprobar.md.
+Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negocio-en-regla (desde 17-12; el antiguo abre-tu-negocio queda privado como respaldo). Leer CLAUDE.md y docs/pendientes.md.
 
 ## Hecho
 - Etapa 0: fichas con fuente oficial (datos/), 3 comunas piloto (Santiago, Maipú, Puente Alto), 5 rubros, 6 correos listos (docs/correos.md).
