@@ -16,3 +16,4 @@
 - Cada respuesta o decisión nueva del dueño se anota en `docs/decisiones.md` con fecha, en el mismo momento.
 - Al terminar, un aviso automático pide actualizar el traspaso, los pendientes y la fila del proyecto en `mis-proyectos` si hubo cambios.
 - El dueño solo hace lo que exige pagar, poner una contraseña o iniciar sesión. Todo lo demás lo hace Claude.
+- **Guardar directo en `main`** (autorizado por el dueño, 19-12-2026): al terminar, Claude sube los cambios a `main` sin pedir Merge. Excepción: lo que se publica en un sitio público o llega a clientes espera la aprobación del dueño en una solicitud de cambio.
