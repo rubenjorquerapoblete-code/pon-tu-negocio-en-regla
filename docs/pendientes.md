@@ -3,7 +3,7 @@
 Orden: de lo más importante a lo menos. Cuando hagas uno, avísame y lo marco.
 
 ## Para aprobar (20-12-2026)
-0. **Aprobar la solicitud de cambio #2** (el sitio dirá que el inicio de actividades del SII es sin costo): entra a github.com/rubenjorquerapoblete-code/pon-tu-negocio-en-regla → pestaña «Pull requests» → #2 → botón verde «Merge pull request» → «Confirm merge».
+0. ~~Aprobar la solicitud de cambio #2~~ HECHO 20-12-2026 (el sitio dirá que el inicio de actividades del SII es sin costo): entra a github.com/rubenjorquerapoblete-code/pon-tu-negocio-en-regla → pestaña «Pull requests» → #2 → botón verde «Merge pull request» → «Confirm merge».
 
 ## Urgente (desbloquea todo)
 1. ~~Publicar el sitio~~ HECHO 18-12-2026: https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (falta: en tu cuenta, Settings → Emails, marcar "Keep my email addresses private").

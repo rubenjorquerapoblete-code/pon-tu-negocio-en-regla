@@ -11,7 +11,7 @@ Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negoci
 ## Revisión diaria 20-12-2026
 - Sitio y sitemap.xml responden (200).
 - Resuelto punto 5 de por-confirmar: inicio de actividades SII sin costo (fuente SII). Ya en datos/ (main).
-- Solicitud de cambio #2 con el sitio regenerado: espera aprobación del dueño.
+- Solicitud de cambio #2 (sitio regenerado) aprobada y unida a main el 20-12-2026.
 - Próximo punto a revisar: 8 o 9 (Ley 21.770 / Ley 21.815 en LeyChile).
 
 ## Pendiente (lo hace el dueño)
