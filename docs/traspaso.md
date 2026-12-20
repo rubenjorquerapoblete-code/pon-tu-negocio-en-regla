@@ -1,4 +1,4 @@
-# Traspaso a conversación nueva (17-12-2026)
+# Traspaso a conversación nueva (actualizado 20-12-2026)
 
 Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negocio-en-regla (desde 17-12; el antiguo abre-tu-negocio queda privado como respaldo). Leer CLAUDE.md y docs/pendientes.md.
 
@@ -7,6 +7,12 @@ Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negoci
 - Nombre elegido: "Pon tu negocio en regla" (falta revisar INAPI y NIC.cl).
 - Etapa 1: sitio en sitio/ (rubro + comuna -> pasos; imprimir PDF; casilla "ya lo hice"; privacidad). Ya está en main.
 - Los 23 trámites de comuna tienen enlace oficial (no verificados desde el servidor, que los bloquea).
+
+## Revisión diaria 20-12-2026
+- Sitio y sitemap.xml responden (200).
+- Resuelto punto 5 de por-confirmar: inicio de actividades SII sin costo (fuente SII). Ya en datos/ (main).
+- Solicitud de cambio #2 con el sitio regenerado: espera aprobación del dueño.
+- Próximo punto a revisar: 8 o 9 (Ley 21.770 / Ley 21.815 en LeyChile).
 
 ## Pendiente (lo hace el dueño)
 1. HECHO 18-12-2026: sitio publicado en https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (inicio, 15 páginas por rubro y comuna, y sitemap.xml cargan bien). Verificado en Google Search Console el 18-12 (archivo sitio/google87a93b68c7548fcf.html; no borrarlo). Imagen para redes y favicon listos. Página de estado: docs/estado.html.
