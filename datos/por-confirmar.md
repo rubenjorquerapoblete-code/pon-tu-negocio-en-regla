@@ -8,7 +8,7 @@ Cuando se confirme un punto: anotar fecha, quién respondió y medio (correo, ll
 2. **Almacén que solo vende envasados sin refrigeración:** ¿necesita autorización sanitaria expresa? ¿Puede usar la declaración jurada de bajo riesgo (Ley 21.770, art. 7 bis del Código Sanitario)? → Seremi de Salud RM.
 3. **Arancel exacto de la autorización sanitaria** (decreto de aranceles). → Seremi de Salud RM.
 4. **Requisitos de cocina para una MEF que elabora alimentos.** Solo se encontraron en un documento no oficial. → Seremi de Salud RM.
-5. **¿El inicio de actividades en el SII tiene costo?** → SII (Mesa de ayuda).
+5. ~~¿El inicio de actividades en el SII tiene costo?~~ **RESUELTO 20-12-2026:** no tiene costo. Fuente: SII, preguntas frecuentes (https://www.sii.cl/preguntas_frecuentes/rut_inicio_actividades/001_105_0138.htm) y SII Educa. Normativa citada por el SII: Circular N° 38 de 2025.
 6. **TE1/TC6 de la SEC:** ¿lo exige cada municipio para dar la patente? → Rentas de cada comuna piloto.
 7. **SAG:** ¿una tienda que solo revende alimento envasado para mascotas debe comunicar inicio de actividades? → SAG.
 8. **Ley 21.770:** fechas de la fase 2 (Diario Oficial 30-10-2026, DFL 1/2026) y si ya existe el reglamento del sistema SUPER. → Diario Oficial / Oficina de Autorizaciones Sectoriales.
