@@ -9,3 +9,4 @@ Las respuestas anteriores al 19-12-2026 están en `docs/plan.md`, `datos/por-con
 - Redes sociales: sí quiere páginas de Facebook e Instagram para Pon tu negocio en regla (19-12-2026). Crear la página necesita que él inicie sesión una vez; desde ahí Claude prepara y programa las publicaciones.
 - Guardar directo en `main` sin pedir Merge (19-12-2026). Excepción: lo que se publica en un sitio público o llega a clientes espera su aprobación en una solicitud de cambio.
 - Aprobó publicar que el inicio de actividades en el SII no tiene costo, con fuente oficial del SII; publicado el 20-12-2026 en las 15 páginas de rubros.
+- Idioma: responder SIEMPRE en español en todos los proyectos, también los mensajes finales y avisos (20-12-2026).
