@@ -1,4 +1,4 @@
-# Traspaso a conversación nueva (actualizado 20-12-2026)
+# Traspaso a conversación nueva (actualizado 21-12-2026)
 
 Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negocio-en-regla (desde 17-12; el antiguo abre-tu-negocio queda privado como respaldo). Leer CLAUDE.md y docs/pendientes.md.
 
@@ -13,6 +13,11 @@ Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negoci
 - Resuelto punto 5 de por-confirmar: inicio de actividades SII sin costo (fuente SII). Ya en datos/ (main).
 - Solicitud de cambio #2 (sitio regenerado) aprobada y unida a main el 20-12-2026.
 - Próximo punto a revisar: 8 o 9 (Ley 21.770 / Ley 21.815 en LeyChile).
+
+## Revisión diaria 21-12-2026
+- Sitio y sitemap.xml responden (200).
+- Resuelto punto 9 de por-confirmar: los cambios de la Ley 21.815 al DL 3.063 aún no rigen (reglamento en borrador; fuente BCN y Mineconomía). Solo en datos/ (main); el sitio no cambia.
+- Próximo punto a revisar: 8 (Ley 21.770, fase 2 y reglamento SUPER). LeyChile bloquea el acceso directo desde el servidor; usar búsqueda web.
 
 ## Pendiente (lo hace el dueño)
 1. HECHO 18-12-2026: sitio publicado en https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (inicio, 15 páginas por rubro y comuna, y sitemap.xml cargan bien). Verificado en Google Search Console el 18-12 (archivo sitio/google87a93b68c7548fcf.html; no borrarlo). Imagen para redes y favicon listos. Página de estado: docs/estado.html.

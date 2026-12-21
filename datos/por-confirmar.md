@@ -12,7 +12,7 @@ Cuando se confirme un punto: anotar fecha, quién respondió y medio (correo, ll
 6. **TE1/TC6 de la SEC:** ¿lo exige cada municipio para dar la patente? → Rentas de cada comuna piloto.
 7. **SAG:** ¿una tienda que solo revende alimento envasado para mascotas debe comunicar inicio de actividades? → SAG.
 8. **Ley 21.770:** fechas de la fase 2 (Diario Oficial 30-10-2026, DFL 1/2026) y si ya existe el reglamento del sistema SUPER. → Diario Oficial / Oficina de Autorizaciones Sectoriales.
-9. **Ley 21.815:** si ya rigen sus cambios a los arts. 25, 26 y 30 bis del DL 3.063. → LeyChile / Rentas.
+9. ~~**Ley 21.815:** si ya rigen sus cambios a los arts. 25, 26 y 30 bis del DL 3.063.~~ **RESUELTO 21-12-2026: todavía NO rigen.** La ley (ferias libres, D.O. 17-06-2026) entra en vigencia 6 meses después de publicado su reglamento (art. segundo transitorio). El reglamento aún es un borrador: estuvo en consulta pública del Ministerio de Economía del 23-10 al 18-11-2026, con respuestas al 20-01-2027. Fuentes: BCN LeyChile (https://www.bcn.cl/leychile/N?i=1225210) y Ministerio de Economía (https://pac.economia.gob.cl/consultas-regulatorias/consulta-publica-para-la-propuesta-de-nuevo-reglamento-ordenanza-local-tipo-y-reglamento-interno-tipo-para-la-implementacion-de-la-ley-n21-815-de-ferias-libres/). Sigue POR CONFIRMAR: el texto exacto de esos cambios y la fecha en que se publique el reglamento (revisar de nuevo desde feb-2027).
 10. **Juntas de vecinos (alcoholes):** plazo de la consulta. → Rentas o Alcoholes de cada comuna.
 
 ## Santiago
