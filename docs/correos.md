@@ -127,7 +127,7 @@ En sii.cl busca la opción **"Contáctenos"** o la **Mesa de Ayuda** y deja esta
 
 ---
 
-## 6. SAG
+## 6. SAG — YA NO ES NECESARIO ENVIARLO (resuelto 22-12-2026 con el Diario Oficial)
 
 En sag.gob.cl busca la **OIRS** o **"Contacto"**.
 
