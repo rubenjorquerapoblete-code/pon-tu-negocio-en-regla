@@ -94,9 +94,19 @@ Advertencia de método: las páginas de leychile cargan algunos artículos de fo
 - Vigencia (RSA art. 8): "La autorización será válida por un plazo de tres años contados desde su otorgamiento y se entenderá automáticamente prorrogada por períodos iguales y sucesivos..."
 - Enlace Código Sanitario: https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=5595
 
-### 3.4 Arancel. CONFIRMADO en ChileAtiende; decreto de aranceles POR CONFIRMAR
-- Cita (ChileAtiende, ficha 172, 19-02-2026): "El arancel base, según la instalación, va desde $12.100 a $899.700, más 0,5% de declaración de capital inicial declarado y presentado ante el Servicio de Impuestos Internos (SII)."
-- [Nota] No se leyó el decreto o resolución de aranceles de la Seremi, por lo que el monto exacto para cada tipo de instalación está POR CONFIRMAR.
+### 3.4 Arancel. CONFIRMADO 23-12-2026 con la resolución de aranceles (Diario Oficial)
+- Norma: Res. exenta N° 473 de 2008, Minsal ("Aranceles de Prestaciones de Salud Ambiental"), punto 1.4.1. Valores 2026 fijados por la **Res. exenta N° 331 de 2026**, Minsal, Diario Oficial 09-04-2026: https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/09/44420/01/2788376.pdf (ficha BCN: https://www.bcn.cl/leychile/navegar?idNorma=1222993).
+- Cómo se calcula: valor base según la actividad + 0,5% del capital inicial declarado ante el SII. **Arancel máximo: $986.100.**
+- Valores base 2026 (ejemplos tomados de la tabla):
+  - Alto riesgo: elaborar platos preparados, emparedados, pastelería, helados, cecinas: $124.300.
+  - Mediano riesgo: elaborar productos de panadería $83.000; expender carnes, cecinas, lácteos, pasteles o platos preparados envasados $63.000; expender alimentos congelados $74.800; almacenar o envasar alimentos que requieren refrigeración $62.600; elaborar con consumo platos preparados que requieren cocción $37.500; expender con consumo platos preparados $25.800 a $31.500.
+  - Bajo riesgo: expender, almacenar, envasar o distribuir alimentos que no requieren refrigeración $37.500; expender en puesto alimentos sin refrigeración o frutas y verduras $20.400; infusiones de té o café con consumo $16.000; expender bebidas sin alcohol con consumo al paso $13.400 (el valor más bajo).
+- Reajuste: los valores suben cada año según el IPC, desde el 10 de enero (Res. exenta 857 de 2025, considerando 4°). **Revisar los valores nuevos en enero-febrero de 2027.**
+- Rebajas (Res. exenta N° 834 de 2025, Minsal, D.O. 11-08-2025: https://www.diariooficial.interior.gob.cl/publicaciones/2025/08/11/44222/01/2682488.pdf):
+  - Desde el 01-01-2026 las micro, pequeñas y medianas empresas y los mayores de 60 años pagan el arancel completo (se acabó la rebaja).
+  - Quien acredite Microempresa Familiar (certificado municipal), estar en el 40% más vulnerable del Registro Social de Hogares, proyecto Fosis u otro programa social: el arancel total es el 20% del vigente (letra e).
+- POR CONFIRMAR con la Seremi: (a) cómo se aplica en la práctica la rebaja al 20%; (b) la regla especial de la microempresa familiar con capital igual o menor a 60 UF (la tabla dice que paga solo un valor base de $34.900, pero el texto publicado está incompleto).
+- [Nota] ChileAtiende (ficha 172, leída el 19-02-2026) decía "$12.100 a $899.700": son valores de años anteriores.
 
 ### 3.5 Tramitación en línea (Seremi en Línea). CONFIRMADO
 - Cita (ChileAtiende): "La autorización se puede solicitar durante todo el año en la plataforma web de SEREMI en Línea." y "Obtén tu Autorización sanitaria de alimentos, ingresando al sitio web del Ministerio de Salud (Minsal), con tu ClaveÚnica."
@@ -325,8 +335,8 @@ Enlace (texto refundido vigente, DS 2.385/1996): https://www.bcn.cl/leychile/nav
 | 1 | SII: plazo de 2 meses (art. 68 CT), trámite en línea, requisitos, domicilio | CONFIRMADO |
 | 1 | SII: costo del inicio de actividades | POR CONFIRMAR |
 | 2 | Tu Empresa en un Día: gratuito (salvo notario), tipos, firma en 60 días, RUT simultáneo | CONFIRMADO |
-| 3 | Seremi alimentos: quién la requiere, documentos, 30 días hábiles, vigencia de 3 años, Seremi en Línea, arancel de ChileAtiende | CONFIRMADO |
-| 3 | Seremi: cómputo del plazo (ley vs. RSA), arancel exacto, bajo riesgo para alimentos, requisitos de cocina doméstica para la MEF | POR CONFIRMAR |
+| 3 | Seremi alimentos: quién la requiere, documentos, 30 días hábiles, vigencia de 3 años, Seremi en Línea, arancel (Res. exenta 331/2026) | CONFIRMADO |
+| 3 | Seremi: cómputo del plazo (ley vs. RSA), rebajas del arancel para MEF, bajo riesgo para alimentos, requisitos de cocina doméstica para la MEF | POR CONFIRMAR |
 | 4 | Peluquerías: estética invasiva requiere autorización (CS 124); peluquería simple no está en el DFL 1/1989 | CONFIRMADO |
 | 4 | Peluquerías: si la peluquería simple necesita resolución de la Seremi | POR CONFIRMAR |
 | 5 | MEF: requisitos, inscripción municipal, exención de limitaciones y autorizaciones salvo el RSA | CONFIRMADO |
