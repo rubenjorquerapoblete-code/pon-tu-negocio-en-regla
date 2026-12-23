@@ -1,4 +1,4 @@
-# Traspaso a conversación nueva (actualizado 22-12-2026)
+# Traspaso a conversación nueva (actualizado 23-12-2026)
 
 Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negocio-en-regla (desde 17-12; el antiguo abre-tu-negocio queda privado como respaldo). Leer CLAUDE.md y docs/pendientes.md.
 
@@ -24,7 +24,15 @@ Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negoci
 - Resuelto en parte punto 8: municipalidades y Seremi de Salud siguen con plazo 31-12-2027 para usar solo SUPER (DFL 1/2026). Falta saber si salió el reglamento del SUPER y el decreto de clasificación.
 - Solo cambian datos/ y docs/ (main). El trámite del SAG no se muestra en ningún rubro, así que no hizo falta cambiar el sitio; `sitio/datos.js` se pondrá al día la próxima vez que se regenere.
 - Dato útil: el Diario Oficial sí abre desde el servidor. Índice por día: https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=DD-MM-AAAA (algunos días tienen dos ediciones). SAG, ChileAtiende y LeyChile no abren directo.
-- Próximo punto a revisar: 3 (arancel de la autorización sanitaria), buscando el decreto en el Diario Oficial.
+
+## Revisión diaria 23-12-2026
+- Sitio y sitemap.xml responden (200).
+- Resuelto punto 3: arancel de la autorización sanitaria de alimentos. Valor base según la actividad ($13.400 a $124.300) más 0,5% del capital inicial, máximo $986.100. Fuente: Res. exenta 331 de 2026, Minsal, Diario Oficial 09-04-2026. Detalle en `datos/investigacion/nacional.md` §3.4.
+- Sigue POR CONFIRMAR: cómo aplica la Seremi la rebaja al 20% para microempresa familiar o 40% más vulnerable (Res. exenta 834 de 2025) y la regla de la MEF con capital hasta 60 UF.
+- datos/ y docs/ en main. El sitio regenerado (9 páginas con el costo nuevo) espera aprobación en la **solicitud de cambio #3**.
+- Ojo: los aranceles se reajustan cada 10 de enero. Buscar la resolución 2027 en el Diario Oficial en enero-febrero de 2027 y actualizar el costo.
+- Dato útil: LeyChile sí se puede leer con la herramienta de búsqueda (proveedor bcn-cl), pero sin las tablas; las tablas están en el PDF del Diario Oficial.
+- Próximo punto a revisar: 1 (peluquería: ¿resolución sanitaria?) o 8 (reglamento del SUPER).
 
 ## Pendiente (lo hace el dueño)
 1. HECHO 18-12-2026: sitio publicado en https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (inicio, 15 páginas por rubro y comuna, y sitemap.xml cargan bien). Verificado en Google Search Console el 18-12 (archivo sitio/google87a93b68c7548fcf.html; no borrarlo). Imagen para redes y favicon listos. Página de estado: docs/estado.html.
