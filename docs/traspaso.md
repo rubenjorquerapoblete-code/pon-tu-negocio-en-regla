@@ -1,4 +1,4 @@
-# Traspaso a conversación nueva (actualizado 23-12-2026)
+# Traspaso a conversación nueva (actualizado 24-12-2026)
 
 Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negocio-en-regla (desde 17-12; el antiguo abre-tu-negocio queda privado como respaldo). Leer CLAUDE.md y docs/pendientes.md.
 
@@ -33,6 +33,12 @@ Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negoci
 - Ojo: los aranceles se reajustan cada 10 de enero. Buscar la resolución 2027 en el Diario Oficial en enero-febrero de 2027 y actualizar el costo.
 - Dato útil: LeyChile sí se puede leer con la herramienta de búsqueda (proveedor bcn-cl), pero sin las tablas; las tablas están en el PDF del Diario Oficial.
 - Próximo punto a revisar: 1 (peluquería: ¿resolución sanitaria?) o 8 (reglamento del SUPER).
+
+## Revisión diaria 24-12-2026
+- Sitio y sitemap.xml responden (200). La solicitud de cambio #3 sigue esperando aprobación.
+- Avance punto 1 (peluquería): la página de Salud Responde RM no lista peluquerías entre las actividades con autorización sanitaria. Un PDF de preguntas frecuentes de la Seremi RM dice que cierto «tipo de establecimientos no requieren autorización sanitaria» (pueden ser fiscalizados), pero no se pudo abrir para ver si habla de peluquerías. Sigue POR CONFIRMAR. Solo cambian datos/ y docs/ (main); el sitio no cambia.
+- Ojo: hoy el Diario Oficial respondió 403 desde el servidor (antes sí abría). Punto 8 no se pudo revisar.
+- Próximo punto: 8 (reglamento del SUPER) si el Diario Oficial vuelve a abrir; si no, 2 (almacén de envasados).
 
 ## Pendiente (lo hace el dueño)
 1. HECHO 18-12-2026: sitio publicado en https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (inicio, 15 páginas por rubro y comuna, y sitemap.xml cargan bien). Verificado en Google Search Console el 18-12 (archivo sitio/google87a93b68c7548fcf.html; no borrarlo). Imagen para redes y favicon listos. Página de estado: docs/estado.html.
