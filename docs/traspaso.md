@@ -1,4 +1,4 @@
-# Traspaso a conversación nueva (actualizado 24-12-2026)
+# Traspaso a conversación nueva (actualizado 25-12-2026)
 
 Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negocio-en-regla (desde 17-12; el antiguo abre-tu-negocio queda privado como respaldo). Leer CLAUDE.md y docs/pendientes.md.
 
@@ -39,6 +39,14 @@ Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negoci
 - Avance punto 1 (peluquería): la página de Salud Responde RM no lista peluquerías entre las actividades con autorización sanitaria. Un PDF de preguntas frecuentes de la Seremi RM dice que cierto «tipo de establecimientos no requieren autorización sanitaria» (pueden ser fiscalizados), pero no se pudo abrir para ver si habla de peluquerías. Sigue POR CONFIRMAR. Solo cambian datos/ y docs/ (main); el sitio no cambia.
 - Ojo: hoy el Diario Oficial respondió 403 desde el servidor (antes sí abría). Punto 8 no se pudo revisar.
 - Próximo punto: 8 (reglamento del SUPER) si el Diario Oficial vuelve a abrir; si no, 2 (almacén de envasados).
+
+## Revisión diaria 25-12-2026
+- Sitio y sitemap.xml responden (200). La solicitud de cambio #3 sigue esperando aprobación.
+- Punto 8: el reglamento del SUPER y el decreto de clasificación aún no salen (revisado Diario Oficial 22, 23 y 24-12). Sigue POR CONFIRMAR.
+- Punto 2 (almacén de envasados): la página de Minsal sigue diciendo que los locales de alimentos requieren autorización previa; no hay reglamento de bajo riesgo para alimentos. Sigue POR CONFIRMAR.
+- Dato útil: el Diario Oficial da 403 con curl, pero sí se lee con la herramienta Firecrawl (firecrawl_scrape). El PDF de la Seremi RM (punto 1) no abre ni con Firecrawl.
+- Solo cambian datos/ y docs/ (main); el sitio no cambia.
+- Próximo punto: 6 (TE1/TC6 de la SEC en patentes) o 11/18 (tasa por mil de Santiago o Maipú en sus ordenanzas).
 
 ## Pendiente (lo hace el dueño)
 1. HECHO 18-12-2026: sitio publicado en https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (inicio, 15 páginas por rubro y comuna, y sitemap.xml cargan bien). Verificado en Google Search Console el 18-12 (archivo sitio/google87a93b68c7548fcf.html; no borrarlo). Imagen para redes y favicon listos. Página de estado: docs/estado.html.
