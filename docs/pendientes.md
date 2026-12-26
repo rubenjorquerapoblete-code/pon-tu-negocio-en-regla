@@ -6,7 +6,7 @@ Orden: de lo más importante a lo menos. Cuando hagas uno, avísame y lo marco.
 0. ~~Aprobar la solicitud de cambio #2~~ HECHO 20-12-2026 (el sitio dirá que el inicio de actividades del SII es sin costo): entra a github.com/rubenjorquerapoblete-code/pon-tu-negocio-en-regla → pestaña «Pull requests» → #2 → botón verde «Merge pull request» → «Confirm merge».
 
 ## Para aprobar (23-12-2026)
-0b. **Aprobar la solicitud de cambio #3** (el sitio mostrará el costo 2026 de la autorización sanitaria de alimentos, con fuente del Diario Oficial): entra a github.com/rubenjorquerapoblete-code/pon-tu-negocio-en-regla → pestaña «Pull requests» → #3 → botón verde «Merge pull request» → «Confirm merge».
+0b. **Aprobar la solicitud de cambio #3** (sigue pendiente al 26-12-2026) (el sitio mostrará el costo 2026 de la autorización sanitaria de alimentos, con fuente del Diario Oficial): entra a github.com/rubenjorquerapoblete-code/pon-tu-negocio-en-regla → pestaña «Pull requests» → #3 → botón verde «Merge pull request» → «Confirm merge».
 
 ## Para revisar (24-12-2026, sigue pendiente al 25-12)
 0c. **Abrir un PDF en el celular (2 minutos):** busca en Google «preguntas frecuentes Profesiones Médicas Seremi RM», abre el PDF de seremi13.redsalud.gob.cl y dime si la frase «no requieren autorización sanitaria» habla de peluquerías. Con eso se resuelve si una peluquería necesita permiso de la Seremi.

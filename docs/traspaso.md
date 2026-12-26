@@ -1,4 +1,4 @@
-# Traspaso a conversación nueva (actualizado 25-12-2026)
+# Traspaso a conversación nueva (actualizado 26-12-2026)
 
 Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negocio-en-regla (desde 17-12; el antiguo abre-tu-negocio queda privado como respaldo). Leer CLAUDE.md y docs/pendientes.md.
 
@@ -47,6 +47,13 @@ Proyecto: "Pon tu negocio en regla" (Chile). Repositorio público: pon-tu-negoci
 - Dato útil: el Diario Oficial da 403 con curl, pero sí se lee con la herramienta Firecrawl (firecrawl_scrape). El PDF de la Seremi RM (punto 1) no abre ni con Firecrawl.
 - Solo cambian datos/ y docs/ (main); el sitio no cambia.
 - Próximo punto: 6 (TE1/TC6 de la SEC en patentes) o 11/18 (tasa por mil de Santiago o Maipú en sus ordenanzas).
+
+## Revisión diaria 26-12-2026
+- Sitio y sitemap.xml responden (200). La solicitud de cambio #3 sigue esperando aprobación.
+- Punto 11 (tasa de patente de Santiago): no hay fuente oficial en línea; solo sitios privados. Sigue POR CONFIRMAR.
+- Punto 28 (aseo Puente Alto): la Ordenanza N° 7 de 2023 seguía vigente en enero de 2026 (Decreto 268); desde 2026 el aseo se paga por TGR en 4 cuotas. El monto 2026 sigue POR CONFIRMAR.
+- Solo cambian datos/ y docs/ (main); el sitio no cambia.
+- Próximo punto: 18 (tasa de Maipú) o 6 (TE1/TC6 de la SEC).
 
 ## Pendiente (lo hace el dueño)
 1. HECHO 18-12-2026: sitio publicado en https://rubenjorquerapoblete-code.github.io/pon-tu-negocio-en-regla/ (inicio, 15 páginas por rubro y comuna, y sitemap.xml cargan bien). Verificado en Google Search Console el 18-12 (archivo sitio/google87a93b68c7548fcf.html; no borrarlo). Imagen para redes y favicon listos. Página de estado: docs/estado.html.

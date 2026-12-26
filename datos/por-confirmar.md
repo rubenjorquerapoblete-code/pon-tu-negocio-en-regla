@@ -16,7 +16,7 @@ Cuando se confirme un punto: anotar fecha, quién respondió y medio (correo, ll
 10. **Juntas de vecinos (alcoholes):** plazo de la consulta. → Rentas o Alcoholes de cada comuna.
 
 ## Santiago
-11. Tasa por mil que aplica Santiago y el monto del derecho de aseo. → Rentas.
+11. Tasa por mil que aplica Santiago y el monto del derecho de aseo. → Rentas. **Revisado 26-12-2026:** no se encontró la tasa en munistgo.cl ni en el Diario Oficial. Solo aparece en sitios privados (que no se usan). **Sigue POR CONFIRMAR**; pedir el decreto por Transparencia o a tramitestgo@munistgo.cl.
 12. Texto vigente de las Ordenanzas N° 94 (derechos) y N° 109 (patentes provisorias). → Rentas / Transparencia.
 13. Condiciones locales de la patente provisoria (la página no cargó). → Rentas.
 14. Costo y plazo del Certificado de Prefactibilidad y plazos de los certificados de zonificación. → DOM.
@@ -37,7 +37,7 @@ Cuando se confirme un punto: anotar fecha, quién respondió y medio (correo, ll
 ## Puente Alto
 26. Plazo de respuesta de la patente definitiva, del CIP y del cambio de destino. → Rentas / DOM.
 27. Patente provisoria: ¿1 año (Ordenanza 24) o 2+1 años (Ley 21.755)? → Rentas.
-28. Tarifa de aseo vigente 2026-2028 ($45.451 en la guía vs $45.541 en la ordenanza 2023-2025). → Rentas.
+28. Tarifa de aseo vigente 2026-2028 ($45.451 en la guía vs $45.541 en la ordenanza 2023-2025). → Rentas. **Revisado 26-12-2026:** el Decreto Ex. N° 268 del 27-01-2026 (https://developing.mpuentealto.cl/siav/vista/transparencia/uploads/doctos/2026/SEMU_01/DECRETO_268.pdf) sigue citando la Ordenanza N° 7 del 26-12-2023, o sea, esa ordenanza seguía vigente en 2026. La página oficial de aseo (https://www.mpuentealto.cl/pago_de_derecho_de_aseo/) dice que desde 2026 se paga por TGR en 4 cuotas (30-04, 30-06, 30-09 y 30-11), pero no da el monto. No se encontró un decreto con la tarifa 2026. **Sigue POR CONFIRMAR** el monto exacto. (El archivo ORD_7.pdf del portal de Transparencia es la versión antigua del año 2000, no usar.)
 29. Informe de zonificación para la Seremi: ¿sin cobro (guía) o 0,1 UTM (ordenanza)? → DOM.
 30. Tasa de la patente MEF y dirección física de la Oficina MEF. → DIDECO.
 31. Cupos disponibles de patentes de alcohol limitadas. → Patentes de Alcoholes.
